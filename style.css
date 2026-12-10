@@ -1,212 +1,353 @@
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    min-width: 1920px;
-    color: black;
-    background: white;
-    font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: black;
+  background: white;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .preview {
-    width: 1920px;
-    margin: 0 auto;
+  width: 100%;
+  margin: 0 auto;
 }
 
 .page {
-    width: 1920px;
-    height: 2408px;
-    overflow: hidden;
-    background: white;
+  width: 100%;
+  min-height: 2408px;
+  overflow-x: hidden;
+  background: white;
 }
 
 .hero {
-    height: 700px;
-    background: #eeeef1;
-    position: relative;
+  height: 700px;
+  background: #eeeef1;
+  position: relative;
 }
 
 .nav {
-    height: 100px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 42px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 42px;
 }
 
 .nav a {
-    color: #59617a;
-    text-decoration: none;
-    text-transform: uppercase;
-    font-size: 12px;
-    font-weight: 700;
+  color: #59617a;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 700;
 }
 
 .hero-content {
-    position: absolute;
-    left: 420px;
-    top: 192px;
+  position: absolute;
+  left: max(24px, calc((100% - 1110px) / 2));
+  top: 192px;
 }
 
 .hero-content h1 {
-    margin: 0 0 30px;
-    font-size: 48px;
-    line-height: 1;
+  margin: 0 0 30px;
+  font-size: 48px;
+  line-height: 1;
 }
 
 .hero-content p {
-    margin: 0 0 42px;
-    color: #697080;
-    font-size: 16px;
-    line-height: 1.7;
+  margin: 0 0 42px;
+  color: #697080;
+  font-size: 16px;
+  line-height: 1.7;
 }
 
 .button {
-    display: inline-flex;
-    width: 225px;
-    height: 65px;
-    align-items: center;
-    justify-content: center;
-    background: #35556e;
-    color: white;
-    text-decoration: none;
-    text-transform: uppercase;
-    font-size: 16px;
+  display: inline-flex;
+  width: 225px;
+  height: 65px;
+  align-items: center;
+  justify-content: center;
+  background: #35556e;
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 16px;
 }
 
 .about {
-    height: 366px;
-    padding-top: 112px;
-    text-align: center;
-    background: white;
+  height: 366px;
+  padding-top: 112px;
+  text-align: center;
+  background: white;
 }
 
 .about h2,
 .work h2 {
-    margin: 0 0 30px;
-    font-size: 32px;
+  margin: 0 0 30px;
+  font-size: 32px;
 }
 
 .about p,
 .work p {
-    margin: 0;
-    color: #777b85;
-    font-size: 16px;
-    line-height: 1.7;
+  margin: 0;
+  color: #777b85;
+  font-size: 16px;
+  line-height: 1.7;
 }
 
 .projects {
-    height: 150px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 48px;
-    background: #31566f;
-    color: white;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  background: #31566f;
+  color: white;
 }
 
 .project {
-    display: flex;
-    align-items: center;
-    gap: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
 }
 
 .project svg {
-    width: 54px;
-    height: 54px;
-    fill: none;
-    stroke: white;
-    stroke-width: 2;
+  width: 54px;
+  height: 54px;
+  fill: none;
+  stroke: white;
+  stroke-width: 2;
 }
 
 .project div {
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
 }
 
 .project strong {
-    font-size: 21px;
-    line-height: 1;
+  font-size: 21px;
+  line-height: 1;
 }
 
 .project span {
-    margin-top: 8px;
-    font-size: 13px;
+  margin-top: 8px;
+  font-size: 13px;
 }
 
 .work {
-    height: 1000px;
-    padding-top: 100px;
-    text-align: center;
-    background: #eeeef1;
+  height: 1000px;
+  padding-top: 100px;
+  text-align: center;
+  background: #eeeef1;
 }
 
 .work h2 {
-    margin-bottom: 26px;
+  margin-bottom: 26px;
 }
 
 .video {
-    position: relative;
-    width: 1110px;
-    height: 600px;
-    margin: 58px auto 0;
-    overflow: hidden;
-    background: #111827;
+  position: relative;
+  width: min(1110px, calc(100% - 48px));
+  aspect-ratio: 1110 / 600;
+  margin: 58px auto 0;
+  overflow: hidden;
+  background: #111827;
 }
 
 .video img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: cover;
-    filter: brightness(.55) saturate(.8);
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  filter: brightness(0.55) saturate(0.8);
 }
 
 .play {
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    width: 100px;
-    height: 100px;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    transform: translate(-50%, -50%);
-    cursor: pointer;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 100px;
+  height: 100px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
 }
 
 .play svg {
-    width: 100px;
-    height: 100px;
-    fill: white;
+  width: 100px;
+  height: 100px;
+  fill: white;
 }
 
 .play svg path {
-    fill: black;
+  fill: black;
 }
 
 footer {
-    height: 192px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding-left: 405px;
-    background: #35556e;
-    color: white;
+  height: 192px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 405px;
+  background: #35556e;
+  color: white;
 }
 
 footer strong {
-    font-size: 21px;
-    line-height: 1;
+  font-size: 21px;
+  line-height: 1;
 }
 
 footer span {
-    margin-top: 12px;
-    font-size: 13px;
+  margin-top: 12px;
+  font-size: 13px;
 }
 
-.size {
+@media (max-width: 1200px) {
+  .hero-content {
+    left: 10%;
+  }
+
+  .projects {
+    height: auto;
+    min-height: 150px;
+    padding: 32px 24px;
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    justify-content: center;
+  }
+
+  footer {
+    padding-left: 10%;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    height: 560px;
+  }
+
+  .nav {
+    height: auto;
+    min-height: 90px;
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+  }
+
+  .nav a {
+    font-size: 11px;
+  }
+
+  .hero-content {
+    left: 24px;
+    right: 24px;
+    top: 170px;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-content p {
+    margin-bottom: 32px;
+  }
+
+  .hero-content p br,
+  .about p br,
+  .work p br {
     display: none;
+  }
+
+  .button {
+    width: 200px;
+  }
+
+  .about {
+    height: auto;
+    min-height: 300px;
+    padding: 80px 24px;
+  }
+
+  .projects {
+    grid-template-columns: repeat(2, max-content);
+  }
+
+  .work {
+    height: auto;
+    min-height: 600px;
+    padding: 70px 24px;
+  }
+
+  .video {
+    width: 100%;
+    margin-top: 40px;
+  }
+
+  .play,
+  .play svg {
+    width: 72px;
+    height: 72px;
+  }
+
+  footer {
+    height: 160px;
+    align-items: center;
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav {
+    gap: 10px 14px;
+  }
+
+  .hero {
+    height: 520px;
+  }
+
+  .hero-content {
+    top: 150px;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-content p,
+  .about p,
+  .work p {
+    font-size: 15px;
+  }
+
+  .projects {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 12px;
+  }
+
+  .project {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .project svg {
+    width: 44px;
+    height: 44px;
+  }
+
+  .project strong {
+    font-size: 18px;
+  }
+
+  .work {
+    padding-inline: 16px;
+  }
+
+  .video {
+    width: 100%;
+  }
 }
